@@ -1,0 +1,145 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url(Images/pattern-background-desktop.svg);
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    background-color: white;
+    width: 360px; /* Slightly wider for comfort */
+    border-radius: 20px; /* Rounded corners */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+/* Header Illustration */
+.header-illustration {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-illustration img {
+    width: 450px;    /* Bigger illustration */
+    max-width: 100%;  /* Keeps it responsive */
+    height: auto;    /* Maintain aspect ratio */
+}
+
+/* Order Summary Details */
+.order-summary {
+    padding: 25px 15px;
+}
+
+.order-summary h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.order-summary p {
+    color: #4b5563; /* Slightly darker gray for readability */
+    font-size: 14px;
+    margin-top: 8px;
+    margin-bottom: 5px;
+    padding: 10px ;
+    line-height: 1.6;
+}
+
+.plan-info {
+    display: flex;
+    align-items: center;         /* Vertically center the items */
+    justify-content: space-between; /* Space between image+text and Change link */
+    background-color: #f3f4f6;   /* Light gray background */
+    margin: 20px 30px;
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.plan-info img {
+    margin-right: 15px;          /* Space between image and text */
+    flex-shrink: 0;              /* Prevent image from shrinking */
+}
+
+.plan-info div {
+    flex-grow: 1;                /* Text block takes available space */
+    text-align: left;            /* Align text to left */
+}
+
+.plan-info strong {
+    display: block;
+    font-size: 16px;
+    color: #111827;
+}
+
+.plan-info p {
+    margin: 5px 0 0;
+    color: #6b7280;
+}
+
+.change-link {
+    color: #7c3aed; /* Purple */
+    text-decoration: underline;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0; /* Prevent link from shrinking */
+}
+
+.change-link {
+    color: hsl(245, 75%, 52%); /* Purple */
+    text-decoration: underline;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    
+}
+
+/* Action Buttons */
+.actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.primary-btn {
+    background-color:hsl(245, 75%, 52%);
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 85%;
+    margin-bottom: 15px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.primary-btn:hover {
+    background-color:hsl(245, 75%, 52%);
+    transform: translateY(-2px);
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 6px 15px hsl(245, 75%, 52%); /* Added shadow */
+}
+
+.secondary-link {
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+}
